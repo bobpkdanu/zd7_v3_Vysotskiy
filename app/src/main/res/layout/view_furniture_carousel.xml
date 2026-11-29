@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/furnitureMotionLayout"
+    android:layout_width="match_parent"
+    android:layout_height="160dp"
+    app:layoutDescription="@xml/furniture_carousel_scene">
+
+    <TextView
+        android:id="@+id/category0"
+        android:layout_width="112dp"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_carousel_card"
+        android:gravity="center"
+        android:text="@string/coaches"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"/>
+
+    <TextView
+        android:id="@+id/category1"
+        android:layout_width="112dp"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_carousel_card"
+        android:gravity="center"
+        android:text="@string/tables"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.25"/>
+
+    <TextView
+        android:id="@+id/category2"
+        android:layout_width="112dp"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_carousel_card"
+        android:gravity="center"
+        android:text="@string/shelfes"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"/>
+
+    <TextView
+        android:id="@+id/category3"
+        android:layout_width="112dp"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_carousel_card"
+        android:gravity="center"
+        android:text="@string/chairs"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.75"/>
+
+    <TextView
+        android:id="@+id/category4"
+        android:layout_width="112dp"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_carousel_card"
+        android:gravity="center"
+        android:text="@string/beds"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"/>
+
+    <androidx.constraintlayout.helper.widget.Carousel
+        android:id="@+id/furnitureCarousel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:carousel_firstView="@id/category2"
+        app:carousel_forwardTransition="@id/forward"
+        app:carousel_backwardTransition="@id/backward"
+        app:carousel_previousState="@id/previous"
+        app:carousel_nextState="@id/next"
+        app:carousel_infinite="true"
+        app:constraint_referenced_ids="category0,category1,category2,category3,category4"/>
+
+</androidx.constraintlayout.motion.widget.MotionLayout>

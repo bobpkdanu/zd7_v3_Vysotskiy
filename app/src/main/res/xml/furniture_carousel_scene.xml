@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <Transition
+        android:id="@+id/forward"
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/next"
+        motion:duration="400">
+        <OnSwipe
+            motion:touchAnchorId="@id/category2"
+            motion:touchAnchorSide="middle"
+            motion:dragDirection="dragLeft"/>
+    </Transition>
+
+    <Transition
+        android:id="@+id/backward"
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/previous"
+        motion:duration="400">
+        <OnSwipe
+            motion:touchAnchorId="@id/category2"
+            motion:touchAnchorSide="middle"
+            motion:dragDirection="dragRight"/>
+    </Transition>
+
+    <ConstraintSet android:id="@+id/start">
+        <Constraint
+            android:id="@id/category0"
+            android:layout_width="112dp"
+            android:layout_height="120dp"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintHorizontal_bias="0.0"/>
+
+        <Constraint
+            android:id="@id/category1"
+            android:layout_width="112dp"
+            android:layout_height="120dp"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintHorizontal_bias="0.25"/>
+
+        <Constraint
+            android:id="@id/category2"
+            android:layout_width="112dp"
+            android:layout_height="120dp"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"/>
+
+        <Constraint
+            android:id="@id/category3"
+            android:layout_width="112dp"
+            android:layout_height="120dp"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintHorizontal_bias="0.75"/>
+
+        <Constraint
+            android:id="@id/category4"
+            android:layout_width="112dp"
+            android:layout_height="120dp"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintHorizontal_bias="1.0"/>
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/next">
+        <Constraint android:id="@id/category0" motion:layout_constraintHorizontal_bias="1.0"/>
+        <Constraint android:id="@id/category1" motion:layout_constraintHorizontal_bias="0.0"/>
+        <Constraint android:id="@id/category2" motion:layout_constraintHorizontal_bias="0.25"/>
+        <Constraint android:id="@id/category3" motion:layout_constraintHorizontal_bias="0.5"/>
+        <Constraint android:id="@id/category4" motion:layout_constraintHorizontal_bias="0.75"/>
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/previous">
+        <Constraint android:id="@id/category0" motion:layout_constraintHorizontal_bias="0.25"/>
+        <Constraint android:id="@id/category1" motion:layout_constraintHorizontal_bias="0.5"/>
+        <Constraint android:id="@id/category2" motion:layout_constraintHorizontal_bias="0.75"/>
+        <Constraint android:id="@id/category3" motion:layout_constraintHorizontal_bias="1.0"/>
+        <Constraint android:id="@id/category4" motion:layout_constraintHorizontal_bias="0.0"/>
+    </ConstraintSet>
+
+</MotionScene>

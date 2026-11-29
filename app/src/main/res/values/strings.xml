@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">zd7_v3_Vysotskiy</string>
+    <string name="coaches">Диваны</string>
+    <string name="tables">Столы</string>
+    <string name="shelfes">Шкафы</string>
+    <string name="chairs">Стулья</string>
+    <string name="beds">Кровати</string>
 </resources>

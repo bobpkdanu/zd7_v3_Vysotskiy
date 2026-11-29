@@ -19,6 +19,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
 import androidx.fragment.app.Fragment
 import com.example.zd7_v3_vysotskiy.api.ApiFurniture
 import com.example.zd7_v3_vysotskiy.api.FurnitureApi
@@ -44,6 +45,18 @@ class HomeFragment : Fragment() {
                         Text("Мебельная фабрика")
                         Text("Режим: $role")
                         OutlinedTextField(query, { query = it }, label = { Text("Поиск по типу мебели") }, modifier = Modifier.fillMaxWidth())
+                        Text("Категории мебели")
+
+                        AndroidView(
+                            factory = { context ->
+                                FurnitureCarouselView(context) { selectedCategory ->
+                                    query = selectedCategory
+                                }
+                            },
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(160.dp)
+                        )
                         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             Button(onClick = { (activity as? MainActivity)?.open(FurnitureFragment()) }) { Text("Мебель") }
                             Button(onClick = { (activity as? MainActivity)?.open(PartsFragment()) }) { Text("Детали") }
