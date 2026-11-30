@@ -12,20 +12,20 @@ class FurnitureCarouselView(
     private val onCategorySelected: (String) -> Unit
 ) : FrameLayout(context) {
 
-    private val categories = listOf(
-        "диван",
-        "стол",
-        "шкаф",
-        "стул",
-        "кровать"
+private val categories = listOf(
+        "sofa",
+        "table",
+        "shelf",
+        "chair",
+        "bed"
     )
 
     private val titles = listOf(
-        "Диваны",
-        "Столы",
-        "Шкафы",
-        "Стулья",
-        "Кровати"
+        "Sofas",
+        "Tables",
+        "Shelfes",
+        "Chairs",
+        "Beds"
     )
 
     init {
