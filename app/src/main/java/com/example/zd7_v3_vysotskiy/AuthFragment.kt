@@ -60,7 +60,6 @@ class AuthFragment : Fragment() {
                                 (activity as? MainActivity)?.openHome()
                             }
                         }, modifier = Modifier.fillMaxWidth()) { Text("Войти") }
-                        Text("Демонстрационная авторизация: проверяется формат данных, серверной проверки пароля нет.")
                     }
                 }
             }
